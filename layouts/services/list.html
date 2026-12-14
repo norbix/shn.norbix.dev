@@ -1,0 +1,7 @@
+﻿{{ define "main" }}
+<section class="block">
+  <h1>{{ .Title }}</h1>
+  {{ partial "services.html" (dict "section" . "full" true) }}
+</section>
+{{ end }}
+

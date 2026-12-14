@@ -1,0 +1,8 @@
+{{ define "main" }}
+<article class="page">
+  <div class="label">{{ site.Title }}</div>
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+  {{ if eq .Layout "about" }}{{ partial "blog.html" . }}{{ end }}
+</article>
+{{ end }}

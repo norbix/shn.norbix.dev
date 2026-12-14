@@ -1,0 +1,13 @@
+---
+title: Discuss a project
+layout: contact
+---
+Tell us what you’re building, where your team needs engineering support, and any deadlines or production constraints that matter.
+
+**Project inquiries:** {{< inquiry >}}
+
+### Company details
+
+{{< company >}}
+
+[View on Google Maps](https://www.google.com/maps/search/?api=1&query=Ko%C5%9Bcielna+14%2C+05-600+Gr%C3%B3jec%2C+Poland)

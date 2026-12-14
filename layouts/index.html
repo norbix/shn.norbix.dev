@@ -1,0 +1,28 @@
+{{ define "main" }}
+<section class="hero">
+  <div>
+    <div class="label">{{ site.Title }}</div>
+    <h1>{{ .Title | markdownify }}</h1>
+    {{ .Content }}
+    <div class="actions">
+      <a class="button" href="{{ relref . "/contact" }}">{{ .Params.cta }} <span aria-hidden="true">→</span></a>
+      <a href="{{ relref . "/work" }}">{{ .Params.secondary }} <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+  <img src="/stack.svg" alt="" width="520" height="460">
+</section>
+{{ with site.GetPage "/services" }}
+<section class="block">
+  <h2>{{ .Title }}</h2>
+  {{ partial "services.html" (dict "section" . "full" false) }}
+</section>
+{{ end }}
+{{ with site.GetPage "/work" }}
+<section class="block">
+  <h2>{{ .Title }}</h2>
+  {{ .Content }}
+  {{ partial "projects.html" (dict "pages" (where .RegularPages "Params.featured" true) "full" false) }}
+  <a href="{{ .RelPermalink }}">{{ .Params.allLabel }} <span aria-hidden="true">→</span></a>
+</section>
+{{ end }}
+{{ end }}

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 460">
+<defs>
+ <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#354c82"/></pattern>
+ <linearGradient id="top" x2="1" y2="1"><stop stop-color="#305190"/><stop offset="1" stop-color="#193773"/></linearGradient>
+ <linearGradient id="blue" x2="1" y2="1"><stop stop-color="#ffe49a"/><stop offset="1" stop-color="#d49929"/></linearGradient>
+ <g id="layer" stroke-linejoin="round">
+  <path fill="#102861" d="M101 0v24l159 85 159-85V0"/>
+  <path fill="#203e7a" d="M101 0v24l159 85V85Z"/>
+  <path fill="url(#top)" d="M101 0l159-85L419 0 260 85Z"/>
+  <path d="M133 0l127-68L387 0 260 68Z" stroke-dasharray="4 4" fill="none"/>
+  <path d="M285 83l19-10m4-2 8-4" stroke-width="4"/>
+  <path d="M123 22l6 3m6 3 6 3m6 3 6 3" stroke-width="5"/>
+ </g>
+ <g id="node"><circle r="7" fill="white"/><circle r="3" fill="#ffda77"/></g>
+</defs>
+<rect x="10" y="12" width="500" height="436" fill="url(#dots)"/>
+<g stroke="#94b6ff" stroke-width="1.4" fill="none">
+ <path d="M101 140L38 106v-42M419 140l64-34V65M101 222l-65 35v74M419 222l64 35v74M173 347l-89 48M347 347l89 48"/>
+ <use href="#node" x="38" y="64"/><use href="#node" x="483" y="65"/>
+ <use href="#node" x="36" y="331"/><use href="#node" x="483" y="331"/>
+ <use href="#node" x="84" y="395"/><use href="#node" x="436" y="395"/>
+ <use href="#layer" y="304"/>
+ <use href="#layer" y="222"/>
+ <path stroke-dasharray="4 4" d="M101 140v164m318-164v164M260 230v162"/>
+ <use href="#layer" y="140"/>
+ <path fill="url(#blue)" d="M101 140l159-85 159 85-159 85Z"/>
+ <g transform="matrix(1 .535 -1 .535 260 140)" stroke="#01144f">
+  <rect x="-63" y="-63" width="126" height="126" rx="4" opacity=".65"/>
+  <path d="M-50-63v-16m25 16v-16M0-63v-16m25 16v-16m25 16v-16M-50 63v16m25-16v16M0 63v16m25-16v16m25-16v16M63-50h16M63-25h16M63 0h16M63 25h16M63 50h16M-63-50h-16M-63-25h-16M-63 0h-16M-63 25h-16M-63 50h-16" opacity=".7"/>
+  <path fill="none" stroke-width="9" d="M-24-21L-45 0l21 21M24-21L45 0 24 21M10-34l-20 68"/>
+ </g>
+</g></svg>

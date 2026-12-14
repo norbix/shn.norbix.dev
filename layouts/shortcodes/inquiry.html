@@ -1,0 +1,4 @@
+{{ with site.Params.email }}<a href="mailto:{{ . }}">{{ . }}</a>{{ else }}[your public business email]{{ end }}
+{{ with site.Params.phone }}<br><strong>Phone:</strong> <a href="tel:{{ replaceRE "[^0-9+]" "" . }}">{{ . }}</a>{{ end }}
+{{ with site.Params.calendlyURL }}<br><strong>Schedule a call:</strong> <a href="{{ . }}">{{ . }}</a>{{ end }}
+{{ with site.Params.whatsappURL }}<br><strong><span aria-hidden="true">💬</span> WhatsApp:</strong> <a href="{{ . }}">{{ . }}</a>{{ end }}

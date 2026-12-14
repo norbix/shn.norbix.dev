@@ -1,0 +1,11 @@
+<div class="services">
+  {{ $icons := slice "M9 6L3 12l6 6M19 6l6 6-6 6M16 2l-4 20" "M8 20a6 6 0 0 1-1-12 8 8 0 0 1 15 3 4.5 4.5 0 0 1 0 9Z" "M1 13h6l4-10 5 19 4-12 2 3h5" "M2 8Q14-3 26 8M6 12Q14 4 22 12M10 16Q14 12 18 16M16 20a2 2 0 1 1-4 0 2 2 0 1 1 4 0Z" }}
+  {{ range $i, $item := .section.Params.services }}
+  <div>
+    <svg width="32" height="28" viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="{{ index $icons $i }}"/></svg>
+    {{ if $.full }}<h2 id="{{ .title | anchorize }}">{{ .title }}</h2>{{ else }}<h3><a href="{{ $.section.RelPermalink }}#{{ .title | anchorize }}">{{ .title }}</a></h3>{{ end }}
+    <p>{{ .summary }}</p>
+    {{ if $.full }}<p>{{ .detail }}</p>{{ end }}
+  </div>
+  {{ end }}
+</div>
