@@ -1,3 +1,3 @@
-<p><strong>{{ site.Params.registeredName }}</strong>{{ range split site.Params.address "\n" }}<br>{{ . }}{{ end }}</p>
+<p><strong>{{ site.Params.registeredName }}</strong><br>{{ site.Params.street }}<br>{{ site.Params.postalCode }} {{ site.Params.city }}, Poland</p>
 <p><strong>Tax ID (NIP)</strong> {{ site.Params.nip }}<br>
 <strong>REGON</strong> {{ site.Params.regon }}</p>

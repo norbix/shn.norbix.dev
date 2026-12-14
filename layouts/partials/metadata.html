@@ -23,7 +23,21 @@
   {{ with site.Params.googleSiteVerification }}<meta name="google-site-verification" content="{{ . }}">{{ end }}
   {{ $org := dict
     "@context" "https://schema.org"
-    "@type" "Organization"
+    "@type" "LocalBusiness"
+    "image" $card.Permalink
+    "address" (dict
+      "@type" "PostalAddress"
+      "streetAddress" site.Params.street
+      "addressLocality" site.Params.city
+      "postalCode" site.Params.postalCode
+      "addressCountry" "PL"
+    )
+    "openingHoursSpecification" (slice (dict
+      "@type" "OpeningHoursSpecification"
+      "dayOfWeek" (slice "Monday" "Tuesday" "Wednesday" "Thursday" "Friday")
+      "opens" site.Params.opens
+      "closes" site.Params.closes
+    ))
     "@id" (printf "%s#organization" .Permalink)
     "name" $brand
     "legalName" site.Params.registeredName

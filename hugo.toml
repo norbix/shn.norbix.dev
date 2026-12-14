@@ -15,8 +15,11 @@ phone = "+48 885-259-225"
 calendlyURL = "https://calendly.com/norbix"
 whatsappURL = "https://wa.me/48885259225"
 registeredName = 'Software House "NORBIX" - Norbert Jakubczak'
-address = """14 Kościelna Street
-05-600 Grójec, Poland"""
+street = "14 Kościelna Street"
+city = "Grójec"
+postalCode = "05-600"
+opens = "09:00"
+closes = "19:00"
 nip = "7971668000"
 regon = "368140256"
 
