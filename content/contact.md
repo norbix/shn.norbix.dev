@@ -1,6 +1,7 @@
 ---
 title: Discuss a project
 layout: contact
+description: Contact Software House NORBIX by email, phone or WhatsApp, or schedule a call with Norbert Jakubczak to discuss your software project.
 ---
 Tell us what you’re building, where your team needs engineering support, and any deadlines or production constraints that matter.
 

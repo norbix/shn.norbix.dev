@@ -1,0 +1,37 @@
+{{ $brand := site.Params.brand }}
+{{ $title := printf "%s | %s" (.Params.seotitle | default .Title) $brand }}
+{{ $logo := (resources.Get "shn.png").Resize "1200x400" }}
+{{ $card := $logo.Filter (images.Padding 115 0 115 0 "#01144f") }}
+<title>{{ $title }}</title>
+<link rel="canonical" href="{{ .Permalink }}">
+<meta name="description" content="{{ .Description }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ $brand }}">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ .Description }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:image" content="{{ $card.Permalink }}">
+<meta property="og:image:width" content="{{ $card.Width }}">
+<meta property="og:image:height" content="{{ $card.Height }}">
+<meta property="og:image:alt" content="Gold SHN helmet and wordmark on navy blue">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ $title }}">
+<meta name="twitter:description" content="{{ .Description }}">
+<meta name="twitter:image" content="{{ $card.Permalink }}">
+<meta name="twitter:image:alt" content="Gold SHN helmet and wordmark on navy blue">
+{{ if .IsHome }}
+  {{ with site.Params.googleSiteVerification }}<meta name="google-site-verification" content="{{ . }}">{{ end }}
+  {{ $org := dict
+    "@context" "https://schema.org"
+    "@type" "Organization"
+    "@id" (printf "%s#organization" .Permalink)
+    "name" $brand
+    "legalName" site.Params.registeredName
+    "url" .Permalink
+    "description" .Description
+    "logo" $logo.Permalink
+    "telephone" (replaceRE "[^0-9+]" "" site.Params.phone)
+    "email" site.Params.email
+  }}
+  <script type="application/ld+json">{{ $org | jsonify | safeJS }}</script>
+{{ end }}

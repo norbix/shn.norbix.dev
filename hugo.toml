@@ -4,7 +4,11 @@ title = 'Software House "NORBIX" - Norbert Jakubczak'
 defaultContentLanguage = "en"
 disableKinds = ["taxonomy", "term", "RSS"]
 
+enableRobotsTXT = true
+
 [params]
+brand = "Software House NORBIX"
+googleSiteVerification = ""
 blogURL = "https://norbix.dev/"
 email = "norbert.jakubczak@gmail.com"
 phone = "+48 885-259-225"
