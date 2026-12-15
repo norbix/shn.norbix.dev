@@ -10,4 +10,4 @@ The platform needed backend services to handle work across logistics and supply-
 
 ## Contribution
 
-Norbert implemented these workflows as microservices written in Go.
+SHN implemented these workflows as microservices written in Go.

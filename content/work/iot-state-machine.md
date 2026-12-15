@@ -10,4 +10,4 @@ The backend needed to represent device states and manage how connected devices m
 
 ## Contribution
 
-Norbert implemented the state transition logic in Python, using FastAPI for the API and Pydantic to model and validate data.
+SHN implemented the state transition logic in Python, using FastAPI for the API and Pydantic to model and validate data.

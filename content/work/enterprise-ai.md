@@ -10,4 +10,4 @@ The chat application had to run on premises and draw on relevant information whe
 
 ## Contribution
 
-Norbert developed the chat application in Python with FastAPI. He used retrieval-augmented generation (RAG) to provide the model with material relevant to each question.
+SHN developed the chat application in Python with FastAPI. The application used retrieval-augmented generation (RAG) to provide the model with material relevant to each question.

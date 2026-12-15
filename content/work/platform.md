@@ -10,4 +10,4 @@ Developers needed to initiate workflows from the command line while keeping Jira
 
 ## Contribution
 
-Norbert built a command-line tool in Go that connected to Jira and automated self-service tasks.
+SHN built a command-line tool in Go that connected to Jira and automated self-service tasks.

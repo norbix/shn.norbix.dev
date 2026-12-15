@@ -10,4 +10,4 @@ Separate systems needed to keep files in sync and exchange data.
 
 ## Contribution
 
-Norbert wrote connectors in Go and used gRPC for communication between systems.
+SHN wrote connectors in Go and used gRPC for communication between systems.

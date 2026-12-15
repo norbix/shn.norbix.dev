@@ -10,4 +10,4 @@ Before implementation began, the team needed to agree on which responsibilities 
 
 ## Contribution
 
-Norbert mapped out service boundaries and defined API contracts that specified what each service could request from another and what response it could expect.
+SHN mapped out service boundaries and defined API contracts that specified what each service could request from another and what response it could expect.

@@ -10,4 +10,4 @@ The backend application had to meet a stringent availability SLA while serving u
 
 ## Contribution
 
-Norbert implemented high availability across all three regions using GSL (WIP/VIP) to route traffic to available backend instances.
+SHN implemented high availability across all three regions using GSL (WIP/VIP) to route traffic to available backend instances.

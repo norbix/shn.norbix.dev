@@ -10,4 +10,4 @@ The distributed data platform needed a repeatable way to provision AWS resources
 
 ## Contribution
 
-Norbert defined infrastructure in reusable Terraform modules and automated provisioning for the platform.
+SHN defined infrastructure in reusable Terraform modules and automated provisioning for the platform.
