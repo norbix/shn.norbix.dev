@@ -8,6 +8,6 @@ featured: true
 
 The analytics application needed a way to access and process data from connected devices.
 
-## Norbert’s contribution
+## Contribution
 
 Norbert built the TypeScript APIs and implemented the backend logic that processed device data for analysis.

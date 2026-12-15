@@ -8,6 +8,6 @@ featured: false
 
 Product delivery involved connecting web applications with backend services and automating supporting workflows.
 
-## Norbert’s contribution
+## Contribution
 
 Custom software development covering backend systems, APIs, automation, and web applications, from architecture and implementation to deployment and maintenance.

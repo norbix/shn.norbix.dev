@@ -8,6 +8,6 @@ featured: false
 
 Separate systems needed to keep files in sync and exchange data.
 
-## Norbert’s contribution
+## Contribution
 
 Norbert wrote connectors in Go and used gRPC for communication between systems.

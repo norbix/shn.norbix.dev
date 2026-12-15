@@ -8,6 +8,6 @@ featured: true
 
 The chat application had to run on premises and draw on relevant information when answering questions.
 
-## Norbert’s contribution
+## Contribution
 
 Norbert developed the chat application in Python with FastAPI. He used retrieval-augmented generation (RAG) to provide the model with material relevant to each question.

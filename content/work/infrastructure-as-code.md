@@ -8,6 +8,6 @@ featured: false
 
 The distributed data platform needed a repeatable way to provision AWS resources.
 
-## Norbert’s contribution
+## Contribution
 
 Norbert defined infrastructure in reusable Terraform modules and automated provisioning for the platform.

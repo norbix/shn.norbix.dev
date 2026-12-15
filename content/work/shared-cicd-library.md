@@ -8,6 +8,6 @@ featured: false
 
 Projects needed a consistent way to run common CI/CD steps without duplicating scripts and configuration in every pipeline.
 
-## Norbert’s contribution
+## Contribution
 
 Norbert built a shared library of Bash functions and YAML templates. The functions handle common tasks, and the templates define how Azure Pipelines runs those tasks across projects.

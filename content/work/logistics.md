@@ -8,6 +8,6 @@ featured: false
 
 The platform needed backend services to handle work across logistics and supply-chain processes.
 
-## Norbert’s contribution
+## Contribution
 
 Norbert implemented these workflows as microservices written in Go.

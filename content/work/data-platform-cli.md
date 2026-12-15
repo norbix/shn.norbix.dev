@@ -8,6 +8,6 @@ featured: false
 
 The data platform needed a way to run operations and validate data in Snowflake from the command line.
 
-## Norbert’s contribution
+## Contribution
 
 Norbert built a Python command-line tool that integrated with Snowflake and automated data operations and validation.

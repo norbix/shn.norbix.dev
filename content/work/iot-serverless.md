@@ -8,6 +8,6 @@ featured: true
 
 Incoming device data needed to pass through several processing steps on AWS.
 
-## Norbert’s contribution
+## Contribution
 
 Norbert wrote TypeScript services for AWS Lambda and used Step Functions to coordinate how device data moved between them.
