@@ -1,4 +1,4 @@
-{{ range .pages }}
+{{ range .pages.ByTitle }}
 <article class="project">
   {{ if $.full }}<h2>{{ else }}<h3>{{ end }}<a href="{{ .RelPermalink }}">{{ .Title }} <span aria-hidden="true">↗</span></a>{{ if $.full }}</h2>{{ else }}</h3>{{ end }}
   <p>{{ .Description }}</p>
