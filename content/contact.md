@@ -16,4 +16,4 @@ Monday–Friday, {{< param "opens" >}}–{{< param "closes" >}} (Europe/Warsaw)
 
 We welcome clients at our Grójec office by appointment. Please call or email to arrange a visit.
 
-[View on Google Maps](https://www.google.com/maps/search/?api=1&query=Ko%C5%9Bcielna+14%2C+05-600+Gr%C3%B3jec%2C+Poland)
+[View on Google Maps](https://www.google.com/maps/search/?api=1&query=Software+House+NORBIX%2C+Ko%C5%9Bcielna+14%2C+05-600+Gr%C3%B3jec%2C+Poland)
