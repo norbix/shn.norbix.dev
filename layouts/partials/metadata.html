@@ -40,6 +40,7 @@
     ))
     "@id" (printf "%s#organization" .Permalink)
     "name" $brand
+    "sameAs" (slice site.Params.companyLinkedInURL)
     "legalName" site.Params.registeredName
     "url" .Permalink
     "description" .Description

@@ -25,7 +25,7 @@
   </div>
 </header>
 <main id="main" class="wrap">{{ block "main" . }}{{ end }}</main>
-<footer><div class="wrap bar">© {{ now.Year }} {{ site.Title }} {{ partial "blog.html" . }}</div></footer>
+<footer><div class="wrap bar">© {{ now.Year }} {{ site.Title }} {{ partial "blog.html" . }} <a href="{{ site.Params.companyLinkedInURL }}" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></div></footer>
 {{ if and hugo.IsProduction (eq .Layout "contact") }}
 <script data-goatcounter="https://sh-norbix.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>

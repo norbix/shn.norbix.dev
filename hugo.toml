@@ -7,6 +7,8 @@ disableKinds = ["taxonomy", "term", "RSS"]
 enableRobotsTXT = true
 
 [params]
+personalLinkedInURL = "https://www.linkedin.com/in/norbix-dev/"
+companyLinkedInURL = "https://www.linkedin.com/company/software-house-norbix-shn/"
 brand = "Software House NORBIX"
 googleSiteVerification = ""
 blogURL = "https://norbix.dev/"
